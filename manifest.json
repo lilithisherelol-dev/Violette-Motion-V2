@@ -1,5 +1,4 @@
 
-
 {
   "name": "Violette Motion",
   "short_name": "Violette",
@@ -8,8 +7,8 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#F1E9FC",
   "theme_color": "#B99AEF",
+  "background_color": "#F1E9FC",
   "icons": [
     {
       "src": "./icon-192.png",
